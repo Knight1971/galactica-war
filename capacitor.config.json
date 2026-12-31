@@ -1,6 +1,6 @@
 {
   "appId": "com.knight1971.galacticawar",
   "appName": "Galactica War",
-  "webDir": ".",
+  "webDir": "www",
   "bundledWebRuntime": false
 }
